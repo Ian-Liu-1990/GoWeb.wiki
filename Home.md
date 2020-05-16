@@ -1,3 +1,4 @@
 # Welcome to the GoWeb wiki!
 
 ###### GoLand開新專案(使用Go Module教學)
+1. [建立一個新的專案](https://github.com/Ian-Liu-1990/GoWeb/wiki/%E5%BB%BA%E7%AB%8B%E4%B8%80%E5%80%8B%E6%96%B0%E7%9A%84%E5%B0%88%E6%A1%88)
